@@ -1,5 +1,7 @@
 # oaslint
 
+[![CI](https://github.com/davidpluharik-wq/oaslint/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/oaslint/actions/workflows/ci.yml)
+
 Offline OpenAPI 3.x JSON linter. It reads a single OpenAPI 3.0.x or 3.1.x JSON
 document, resolves local `$ref` pointers and reports structural problems with
 precise JSON Pointer locations. No network access, no dependencies, Python 3.9+.
